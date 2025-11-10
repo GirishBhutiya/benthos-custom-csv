@@ -1,0 +1,20 @@
+input:
+  csv_trigger:
+    timeout: 15 
+    full_file_path: /media/btl/T7 Shield/windows Downloads/DiabMT_Measurement_Export_FullStructure.csv
+    header_row: 7
+    trigger_column: 3
+    trigger_order: ASC
+    node: '{"name":"Pressure", "group": "D001", "subGroup": "mssql", "historian": "historian", "origin": "IMP","site":"IMP","assetName":"D001"}'
+
+pipeline:
+  processors:
+    - bloblang: |
+        root = this
+        root.timestamp_ms = (timestamp_unix_nano() / 1000000).floor()
+output:
+  mqtt:
+    urls:
+      - 'localhost:1883'
+    topic: 'ia/raw/csv/'
+    client_id: benthos-umh
