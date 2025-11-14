@@ -25,7 +25,7 @@ import (
 
 	"github.com/gopcua/opcua/ua"
 
-	. "github.com/united-manufacturing-hub/benthos-umh/opcua_plugin"
+	. "github.com/GirishBhutiya/benthos-custom-csv/plugins/opcua_plugin"
 
 	. "github.com/onsi/ginkgo/v2"
 	. "github.com/onsi/gomega"

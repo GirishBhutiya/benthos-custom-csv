@@ -25,7 +25,7 @@ import (
 	. "github.com/onsi/ginkgo/v2"
 	. "github.com/onsi/gomega"
 
-	. "github.com/united-manufacturing-hub/benthos-umh/opcua_plugin"
+	. "github.com/GirishBhutiya/benthos-custom-csv/plugins/opcua_plugin"
 )
 
 var _ = Describe("100k Scale Browse Test", Label("100k_scale"), func() {

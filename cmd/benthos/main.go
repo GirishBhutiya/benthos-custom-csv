@@ -17,8 +17,8 @@ package main
 import (
 	"context"
 
-	_ "github.com/GirishBhutiya/bgr-custom-csv/plugins/csv_plugin"
-	_ "github.com/GirishBhutiya/bgr-custom-csv/plugins/opcua_plugin"
+	_ "github.com/GirishBhutiya/benthos-custom-csv/plugins/csv_plugin"
+	_ "github.com/GirishBhutiya/benthos-custom-csv/plugins/opcua_plugin"
 	"github.com/redpanda-data/benthos/v4/public/service"
 
 	//_ "github.com/redpanda-data/connect/v4/public/components/all"

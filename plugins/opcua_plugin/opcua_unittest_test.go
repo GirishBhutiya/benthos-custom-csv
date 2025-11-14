@@ -26,7 +26,7 @@ import (
 	. "github.com/onsi/ginkgo/v2"
 	. "github.com/onsi/gomega"
 
-	. "github.com/united-manufacturing-hub/benthos-umh/opcua_plugin"
+	. "github.com/GirishBhutiya/benthos-custom-csv/plugins/opcua_plugin"
 )
 
 var _ = Describe("Unit Tests", func() {
@@ -778,7 +778,7 @@ var _ = Describe("Browse with StatusBadNodeIDUnknown", func() {
 			// Start browsing
 			wg.Add(1)
 			go func() {
-			Browse(ctx, rootFolder, path, logger, parentNodeId, nodeChan, errChan, wg, opcuaBrowserChan, visited, GetProfileByName(ProfileAuto))
+				Browse(ctx, rootFolder, path, logger, parentNodeId, nodeChan, errChan, wg, opcuaBrowserChan, visited, GetProfileByName(ProfileAuto))
 			}()
 			wg.Wait()
 			close(nodeChan)

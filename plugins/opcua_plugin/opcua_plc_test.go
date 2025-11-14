@@ -24,8 +24,8 @@ import (
 	"github.com/gopcua/opcua/id"
 	"github.com/gopcua/opcua/ua"
 
+	. "github.com/GirishBhutiya/benthos-custom-csv/plugins/opcua_plugin"
 	"github.com/redpanda-data/benthos/v4/public/service"
-	. "github.com/united-manufacturing-hub/benthos-umh/opcua_plugin"
 
 	. "github.com/onsi/ginkgo/v2"
 	. "github.com/onsi/gomega"
